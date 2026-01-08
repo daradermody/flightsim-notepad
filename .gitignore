@@ -1,0 +1,33 @@
+node_modules/
+
+# Frontend build outputs
+dist/
+build/
+
+# Rust/Cargo build artifacts
+src-tauri/target/
+
+# Local environment variables
+.env
+.env*.local
+
+# IDE and OS specific files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tauri-specific logs or temp files
+*.log
+src-tauri/gen/
+
+# Yarn 2+ Zero-Installs
+.yarn/*
+!.yarn/cache
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
